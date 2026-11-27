@@ -366,7 +366,7 @@ button { font-family: inherit; }
 }
 
 .sprite {
-  width: calc(84 * var(--u));
+  width: calc(92 * var(--u));
   height: auto;
   display: block;
   filter: drop-shadow(0 3px 3px rgba(80, 60, 100, .10));
@@ -452,7 +452,8 @@ button { font-family: inherit; }
   bottom: calc(100% + 14px);
   left: 50%;
   transform: translate(-50%, 5px) scale(.96);
-  max-width: calc(170 * var(--u) + 60px);
+  width: max-content;
+  max-width: min(210px, 34vw);
   min-width: 44px;
   padding: 6px 10px;
   border-radius: 14px;

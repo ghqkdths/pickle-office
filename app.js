@@ -407,7 +407,7 @@ function onArrive() {
   state.suggestedFor = zone.id;
   toast(
     `${zone.icon} ${zone.name}에 도착했어요`,
-    `상태를 '${STATUS[zone.suggest].label}'(으)로 바꿀까요?`,
+    `상태를 '${STATUS[zone.suggest].label}'으로 바꿀까요?`,
     { label: '바꾸기', onClick: () => setStatus(zone.suggest) },
   );
 }
@@ -859,7 +859,7 @@ function joinAs(member, options = {}) {
   publish(true);
   state.db.armDisconnect(`presence/${member.id}`);
   showBubble(member.id, `${member.name} 입장! 🥒`, 6000);
-  toast(`🥒 ${member.name}(으)로 입장했어요`, '바닥을 눌러 걸어 보세요. 방향키도 돼요.');
+  toast(`🥒 ${member.name} 피클로 입장했어요`, '바닥을 눌러 걸어 보세요. 방향키도 돼요.');
   officeEl.focus({ preventScroll: true });
 }
 
